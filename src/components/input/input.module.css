@@ -1,0 +1,30 @@
+.container {
+  display: flex;
+  justify-content: center;
+  border: 0.1px solid #ffffff;
+  border-radius: 10px;
+  padding: 4px 10px;
+  gap: 15px;
+  align-items: center;
+}
+
+.input {
+  flex: 1;
+  padding: 10px 4px;
+  outline: none;
+  border: none;
+  color: #fff;
+  background-color: transparent;
+}
+
+.span {
+  transition: ease-in 250ms;
+  border-radius: 50%;
+  background-color: transparent;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.span:hover {
+  background-color: #ffffff1a;
+}
